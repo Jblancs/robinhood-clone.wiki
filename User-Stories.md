@@ -55,6 +55,8 @@
 - As a logged out user, I will see what the site has to offer with a few links and articles
   - I can log in or sign up if I do not have an account yet
 
+### WatchList (Feature 1)
+
 ### Get Watchlist list
 
 - As a logged in user, I want to be able to view list of watchlists by clicking on the name.
@@ -122,7 +124,10 @@
       - shows market value with today's return and total return
       - shows average cost with number of shares and portfolio diversity
 
+### Portfolio (Feature 2)
+
 ### View Portfolio
+
 - As a logged in user, I want to be able to view my portfolio if I own stocks.
  - When I'm on the `/` page:
    - I can see all stocks I own
