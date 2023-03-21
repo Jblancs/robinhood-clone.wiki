@@ -55,15 +55,6 @@
 - As a logged out user, I will see what the site has to offer with a few links and articles
   - I can log in or sign up if I do not have an account yet
 
-### Depositing Funds
-
-- As a logged in user, I want to be able to add buying power to my account by clicking on buying power then deposit funds
-  - When I'm on the `/` page:
-    - I can click on buying power and a drop down will show a "deposit funds" button
-      - Clicking deposit fund will pop up a modal showing:
-        - Amount to deposit
-        - Confirm deposit button
-
 ### Get Watchlist list
 
 - As a logged in user, I want to be able to view list of watchlists by clicking on the name.
@@ -156,7 +147,31 @@
         - selling a stock has the same fields but instead of buying power it shows number of shares
     - If anything other than number is entered it will default to 0
 
-### View historical data
+### Payment method (feature 3)
+
+- As a logged in user, I want to be able to add buying power to my account by clicking on buying power then deposit funds
+  - When I'm on the `/transfers` page:
+    - I can click on buying power and a drop down will show a "deposit funds" button
+      - Clicking deposit fund will pop up a modal showing:
+        - Amount to deposit
+        - Confirm deposit button
+
+### Add Payment method
+- As a logged in user, I want to be able to add a banking account to make deposits
+  - When I'm on the `/transfers` page:
+    -Button that allows me to add a banking account:
+      - Bank name
+      - Routing number
+      - Account number
+
+### Update Payment Method
+- As a logged in user, I want to be able to update a banking account
+
+
+### Delete Payment Method
+- As a logged in user, I want to be able to Delete a banking account
+
+### View historical data (bonus)
 
 - As a logged in user, I want to be able to click the "Account" dropdown and click "transfers" or "history".
   - When I'm on the `/account/transfers` page:
