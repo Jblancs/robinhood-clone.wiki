@@ -131,7 +131,14 @@
       - shows market value with today's return and total return
       - shows average cost with number of shares and portfolio diversity
 
-### Buying/Selling a Stock
+### View Portfolio
+- As a logged in user, I want to be able to view my portfolio if I own stocks.
+ - When I'm on the `/` page:
+   - I can see all stocks I own
+   - How many shares of each stock
+   - current price of each stock and gain/loss
+
+### Create/Update a Portfolio by Buying/Selling a Stock
 
 - As a logged in user, I want to be able to buy/sell a stock.
   - When I'm on the `/stocks/:ticker` page:
@@ -149,7 +156,7 @@
         - selling a stock has the same fields but instead of buying power it shows number of shares
     - If anything other than number is entered it will default to 0
 
-### View history page
+### View historical data
 
 - As a logged in user, I want to be able to click the "Account" dropdown and click "transfers" or "history".
   - When I'm on the `/account/transfers` page:
