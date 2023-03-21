@@ -152,6 +152,12 @@
         - selling a stock has the same fields but instead of buying power it shows number of shares
     - If anything other than number is entered it will default to 0
 
+### Deleting a stock from portfolio
+- As a logged in user, I want to be able to delete a stock from my portfolio by selling all shares that I own.
+  - When I'm on the `/stocks/:ticker` page:
+      - selling a stock has the same fields but instead of buying power it shows number of shares
+      - selling all shares will remove the stock from a users portfolio
+
 ### Payment method (feature 3)
 
 - As a logged in user, I want to be able to add buying power to my account by clicking on buying power then deposit funds
