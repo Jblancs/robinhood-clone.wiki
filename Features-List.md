@@ -19,14 +19,23 @@ Robingood, a Robinhood clone, is a website for users to buy and sell stocks from
 - User can delete a created watchlist
 - User can update a watchlist by adding and removing stocks from the list
 
-### 3. Stock Search
+### 3. Payment Method
+- User can make a deposit to their account to increase buying power
+- User can view transaction history for a specific stock or all stock transaction made on the account
+- User can view all transfers (deposits) made on the account
+- User can create/update/delete banking information for making deposits
+
+### 4. Working on figuring out fourth full crud feature feature
+
+### Bonus. Stock Search 
 - User can click on stock owned or in watch list to see details on stock
 - User can search a stock by its name or ticker in the search bar to see more details on a specific stock
 
-### 4. Transfers
-- User can make a deposit to their account to increase buying power
+### Bonus. Trending List/Categories 
+- Shows list of stocks under a specific category or list 
+- Ex. Technology, Healthcare, Real Estate
 
-### 5. History
-- User can view transaction history for a specific stock or all stock transaction made on the account
-- User can view all transfers (deposits) made on the account
+
+
+
 
