@@ -55,7 +55,7 @@
 - As a logged out user, I will see what the site has to offer with a few links and articles
   - I can log in or sign up if I do not have an account yet
 
-### WatchList (Feature 1)
+## WatchList (Feature 1)
 
 ### Get Watchlist list
 
@@ -124,7 +124,7 @@
       - shows market value with today's return and total return
       - shows average cost with number of shares and portfolio diversity
 
-### Portfolio (Feature 2)
+## Portfolio (Feature 2)
 
 ### View Portfolio
 
@@ -158,7 +158,7 @@
       - selling a stock has the same fields but instead of buying power it shows number of shares
       - selling all shares will remove the stock from a users portfolio
 
-### Payment method (feature 3)
+## Payment method (feature 3)
 
 - As a logged in user, I want to be able to add buying power to my account by clicking on buying power then deposit funds
   - When I'm on the `/transfers` page:
@@ -182,7 +182,7 @@
 ### Delete Payment Method
 - As a logged in user, I want to be able to Delete a banking account
 
-### Recurring Investment (feature 4)
+## Recurring Investment (feature 4)
 
 ### Viewing all recurring investments
 - As a logged in user, I want to be view all recurring investments
