@@ -9,3 +9,5 @@
 ![9-history-invest](https://user-images.githubusercontent.com/114701352/226760199-a5e528c4-8bc4-4b36-abb2-048d6ea9fac3.PNG)
 ![10-history-payment](https://user-images.githubusercontent.com/114701352/226760200-9324b86f-31be-4f42-b95c-6ca4c3df49b2.PNG)
 ![11-history-all-investing](https://user-images.githubusercontent.com/114701352/226760201-0030eb48-a874-4421-9d85-9eff11f99c74.PNG)
+![12-recurring](https://user-images.githubusercontent.com/114701352/226769009-f388a354-35e8-4d7d-9af9-3c925c1e05c9.PNG)
+![13-recurring](https://user-images.githubusercontent.com/114701352/226769010-007558ad-425f-4e65-bd81-eb883c4696e9.PNG)
