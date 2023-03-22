@@ -182,6 +182,39 @@
 ### Delete Payment Method
 - As a logged in user, I want to be able to Delete a banking account
 
+### Recurring Investment (feature 4)
+
+### Viewing all recurring investments
+- As a logged in user, I want to be view all recurring investments
+  - When I'm on the `/recurring` page:
+     - There will be a button that will pop up a modal
+     - There will be a list of all recurring investments
+
+### Creating a recurring investment
+
+- As a logged in user, I want to set up a recurring investment
+  - When I'm on the `/recurring` page:
+     - There will be a button that will pop up a modal and input fields:
+        - Stock
+        - shares
+        - frequency (weekly or monthly)
+        - payment info
+
+### Updating a recurring investment
+
+- As a logged in user, I want to be able to update a recurring investment
+  - When I'm on the `/recurring` page:
+     - There will be a button that will pop up a modal and allow me to update:
+        - shares
+        - frequency (weekly or monthly)
+        - payment info
+
+### Updating a recurring investment
+
+- As a logged in user, I want to be able to cancel a recurring investment
+  - When I'm on the `/recurring` page:
+     - There will be a cancel button that will pop up a modal asking me to confirm cancellation
+
 ### View historical data (bonus)
 
 - As a logged in user, I want to be able to click the "Account" dropdown and click "transfers" or "history".
