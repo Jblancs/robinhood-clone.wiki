@@ -160,6 +160,8 @@
 
 ## Payment method (feature 3)
 
+### Viewing Payment methods
+
 - As a logged in user, I want to be able to add buying power to my account by clicking on buying power then deposit funds
   - When I'm on the `/transfers` page:
     - I can click on buying power and a drop down will show a "deposit funds" button
@@ -170,7 +172,7 @@
 ### Add Payment method
 - As a logged in user, I want to be able to add a banking account to make deposits
   - When I'm on the `/transfers` page:
-    -Button that allows me to add a banking account:
+    - Button that allows me to add a banking account:
       - Bank name
       - Routing number
       - Account number
@@ -209,7 +211,7 @@
         - frequency (weekly or monthly)
         - payment info
 
-### Updating a recurring investment
+### Deleting a recurring investment
 
 - As a logged in user, I want to be able to cancel a recurring investment
   - When I'm on the `/recurring` page:
