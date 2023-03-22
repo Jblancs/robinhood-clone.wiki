@@ -25,7 +25,11 @@ Robingood, a Robinhood clone, is a website for users to buy and sell stocks from
 - User can view all transfers (deposits) made on the account
 - User can create/update/delete banking information for making deposits
 
-### 4. Working on figuring out fourth full crud feature feature
+### 4. Recurring Investment
+- User can set up a recurring investment in a specific stock
+- User can input the frequency of the investment and the number of total investments (or time period)
+- User can input the number of shares
+- User can cancel recurring investment or update the number of shares bought
 
 ### Bonus. Stock Search 
 - User can click on stock owned or in watch list to see details on stock
